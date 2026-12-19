@@ -33,7 +33,8 @@ RESULT:
   The given component was completed.
 
 IMAGE:
-     <img width="1600" height="899" alt="WhatsApp Image 2026-12-10 at 4 06 38 PM (1)" src="https://github.com/user-attachments/assets/b1132d6f-9911-49d3-922a-a529ba406bb6" />
+  <img width="1600" height="897" alt="WhatsApp Image 2026-12-19 at 3 04 12 PM" src="https://github.com/user-attachments/assets/f336ba6e-d1db-4cfa-ad76-cbeb6b0bba2c" />
+
 
 FILE:
    https://drive.google.com/file/d/1IrfUr1jTK1jRZNWeKs-WgrdODedZJvzc/view?usp=drive_link
